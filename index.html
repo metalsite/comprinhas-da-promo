@@ -5,73 +5,76 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Comprinhas da Promo — achadinhos e ofertas da Shopee</title>
 <meta name="description" content="Comprinhas da Promo: seleção de achadinhos e ofertas da Shopee com desconto, preço e link direto para a loja.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ee4d2d'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232a1454'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Arial' font-weight='bold' fill='%23c8f169' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
 <style>
   :root{
-    --laranja:#ee4d2d; --laranja2:#ff7337; --rosa:#e91e63;
-    --fundo:#fff7f2; --card:#ffffff; --texto:#222; --cinza:#6b6b6b;
-    --borda:#f3ddd2; --sombra:0 4px 18px rgba(238,77,45,.10);
+    --roxo:#2a1454; --roxo2:#4b2382; --lima:#c8f169; --lima2:#9fd63a;
+    --creme:#fff8ec; --card:#ffffff; --texto:#241239; --cinza:#6f6480;
+    --borda:#e3d5f7;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--fundo);color:var(--texto)}
+  body{font-family:'Trebuchet MS','Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--creme);color:var(--texto)}
   a{text-decoration:none}
-  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--borda)}
+  header{position:sticky;top:0;z-index:50;background:var(--roxo);border-bottom:4px solid var(--lima)}
   .topo{max-width:1180px;margin:auto;padding:12px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;color:var(--texto)}
-  .logo .sacola{width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,var(--laranja),var(--rosa));display:grid;place-items:center;color:#fff;font-size:1.25rem}
-  .logo span{color:var(--laranja)}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.3rem;color:#fff;letter-spacing:-.02em}
+  .logo .sacola{width:42px;height:42px;border-radius:13px;background:var(--lima);display:grid;place-items:center;font-size:1.3rem;transform:rotate(-6deg)}
+  .logo span{color:var(--lima)}
   .busca{flex:1;min-width:200px;display:flex}
-  .busca input{flex:1;padding:11px 14px;border:2px solid var(--borda);border-radius:999px;font-size:1rem;outline:none;background:#fff}
-  .busca input:focus{border-color:var(--laranja2)}
-  .hero{background:linear-gradient(120deg,var(--laranja),var(--laranja2) 55%,var(--rosa));color:#fff}
-  .hero-in{max-width:1180px;margin:auto;padding:38px 16px 34px}
-  .hero h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.15;margin-bottom:10px}
-  .hero p{font-size:clamp(1rem,2.4vw,1.15rem);opacity:.96;max-width:640px}
-  .hero .selos{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-  .hero .selos span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:5px 12px;border-radius:999px;font-size:.85rem;font-weight:600}
-  main{max-width:1180px;margin:auto;padding:20px 16px 44px}
+  .busca input{flex:1;padding:11px 16px;border:2px solid transparent;border-radius:999px;font-size:1rem;outline:none;background:#fff;color:var(--texto)}
+  .busca input:focus{border-color:var(--lima)}
+  .hero{background:radial-gradient(circle at 88% 12%,rgba(200,241,105,.55) 0 90px,transparent 91px),radial-gradient(circle at 6% 92%,rgba(200,241,105,.28) 0 70px,transparent 71px),linear-gradient(125deg,var(--roxo),var(--roxo2));color:#fff}
+  .hero-in{max-width:1180px;margin:auto;padding:44px 16px 40px}
+  .hero .kicker{display:inline-block;background:var(--lima);color:var(--roxo);font-weight:900;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 13px;border-radius:999px;transform:rotate(-2deg);margin-bottom:16px}
+  .hero h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.08;margin-bottom:12px;font-weight:900;letter-spacing:-.02em;max-width:720px}
+  .hero h1 em{font-style:normal;color:var(--lima)}
+  .hero p{font-size:clamp(1rem,2.4vw,1.15rem);opacity:.94;max-width:620px;line-height:1.5}
+  .hero .selos{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+  .hero .selos span{background:rgba(255,255,255,.12);border:1.5px solid rgba(200,241,105,.65);color:#fff;padding:6px 13px;border-radius:999px;font-size:.86rem;font-weight:700}
+  main{max-width:1180px;margin:auto;padding:22px 16px 48px}
   .controles{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
   .chips{display:flex;gap:8px;flex-wrap:wrap;flex:1}
-  .chip{border:1.5px solid var(--borda);background:#fff;color:var(--texto);padding:8px 14px;border-radius:999px;font-size:.92rem;font-weight:600;cursor:pointer;transition:.15s}
-  .chip:hover{border-color:var(--laranja2)}
-  .chip.ativo{background:var(--laranja);border-color:var(--laranja);color:#fff}
-  select{padding:9px 12px;border:1.5px solid var(--borda);border-radius:999px;font-size:.92rem;font-weight:600;background:#fff;color:var(--texto);cursor:pointer}
-  .contador{color:var(--cinza);font-size:.9rem;margin:10px 2px 16px}
-  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:16px}
-  .card{background:var(--card);border:1px solid var(--borda);border-radius:16px;overflow:hidden;box-shadow:var(--sombra);display:flex;flex-direction:column;transition:transform .15s}
-  .card:hover{transform:translateY(-3px)}
-  .foto{position:relative;aspect-ratio:1/1;background:linear-gradient(135deg,#ffe3d6,#ffd9e4);display:grid;place-items:center;overflow:hidden}
+  .chip{border:2px solid var(--borda);background:#fff;color:var(--roxo);padding:8px 15px;border-radius:999px;font-size:.92rem;font-weight:800;cursor:pointer;transition:.15s;font-family:inherit}
+  .chip:hover{border-color:var(--roxo2)}
+  .chip.ativo{background:var(--roxo);border-color:var(--roxo);color:var(--lima)}
+  select{padding:9px 13px;border:2px solid var(--borda);border-radius:999px;font-size:.92rem;font-weight:800;background:#fff;color:var(--roxo);cursor:pointer;font-family:inherit}
+  .contador{color:var(--cinza);font-size:.92rem;font-weight:700;margin:12px 2px 16px}
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:18px}
+  .card{background:var(--card);border:2px solid var(--roxo);border-radius:20px;overflow:hidden;box-shadow:6px 6px 0 rgba(42,20,84,.16);display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+  .card:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 rgba(159,214,58,.55)}
+  .foto{position:relative;aspect-ratio:1/1;background:linear-gradient(135deg,#efe6ff,#e4f7c3);display:grid;place-items:center;overflow:hidden}
   .foto img{width:100%;height:100%;object-fit:cover;display:block}
   .foto .semfoto{font-size:3rem}
-  .off{position:absolute;top:10px;left:10px;background:var(--rosa);color:#fff;font-weight:800;font-size:.8rem;padding:4px 9px;border-radius:999px}
+  .off{position:absolute;top:11px;left:11px;background:var(--lima);color:var(--roxo);font-weight:900;font-size:.82rem;padding:5px 10px;border-radius:999px;transform:rotate(-4deg);border:2px solid var(--roxo)}
   .corpo{padding:13px 14px 15px;display:flex;flex-direction:column;gap:6px;flex:1}
-  .cat{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--laranja)}
-  .nome{font-size:.98rem;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em}
-  .vendas{font-size:.82rem;color:var(--cinza)}
-  .preco{font-size:1.35rem;font-weight:800;color:var(--laranja);margin-top:auto}
-  .preco small{font-size:.8rem;font-weight:600;color:var(--cinza)}
-  .botao{margin-top:8px;display:block;text-align:center;background:linear-gradient(90deg,var(--laranja),var(--laranja2));color:#fff;font-weight:700;padding:11px;border-radius:11px;transition:.15s}
-  .botao:hover{filter:brightness(1.07)}
-  .vazio{grid-column:1/-1;text-align:center;color:var(--cinza);padding:44px 10px;font-size:1.02rem}
-  footer{border-top:1px solid var(--borda);background:#fff}
-  .rodape{max-width:1180px;margin:auto;padding:24px 16px 30px;color:var(--cinza);font-size:.88rem;line-height:1.6}
-  .rodape strong{color:var(--texto)}
-  @media(max-width:560px){.grade{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:11px}.preco{font-size:1.15rem}}
+  .cat{font-size:.72rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:var(--roxo2)}
+  .nome{font-size:.98rem;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em}
+  .vendas{font-size:.82rem;color:var(--cinza);font-weight:600}
+  .preco{font-size:1.38rem;font-weight:900;color:var(--roxo);margin-top:auto;letter-spacing:-.01em}
+  .preco small{font-size:.8rem;font-weight:700;color:var(--cinza)}
+  .botao{margin-top:9px;display:block;text-align:center;background:var(--lima);color:var(--roxo);font-weight:900;padding:12px;border-radius:13px;border:2px solid var(--roxo);transition:.15s}
+  .botao:hover{background:var(--roxo);color:var(--lima)}
+  .vazio{grid-column:1/-1;text-align:center;color:var(--cinza);padding:44px 10px;font-size:1.02rem;font-weight:700}
+  footer{background:var(--roxo);border-top:4px solid var(--lima)}
+  .rodape{max-width:1180px;margin:auto;padding:26px 16px 32px;color:#e9e1fb;font-size:.89rem;line-height:1.65}
+  .rodape strong{color:var(--lima)}
+  @media(max-width:560px){.grade{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}.preco{font-size:1.16rem}}
 </style>
 </head>
 <body>
 <header>
   <div class="topo">
-    <div class="logo"><span class="sacola">🛍️</span>Comprinhas <span>da Promo</span></div>
+    <div class="logo"><span class="sacola">🏷️</span>Comprinhas <span>da Promo</span></div>
     <div class="busca"><input id="busca" type="search" placeholder="Buscar produto... ex.: fone, creatina, pet" aria-label="Buscar produto"></div>
   </div>
 </header>
 
 <section class="hero">
   <div class="hero-in">
-    <h1>Achadinhos da Shopee, escolhidos a dedo 🧡</h1>
-    <p>Promoções com desconto de verdade, preço na tela e link direto para a loja. É só tocar em “Ver oferta” e aproveitar antes que acabe.</p>
-    <div class="selos"><span>🔥 Ofertas atualizadas</span><span>💸 Preços baixos</span><span>🚚 Compra segura na Shopee</span></div>
+    <span class="kicker">Achadinhos toda semana</span>
+    <h1>Promo boa é promo <em>compartilhada</em>.</h1>
+    <p>Eu garimpo as ofertas, confiro o preço e deixo tudo prontinho aqui: é só tocar em “Ver oferta” e aproveitar antes que acabe.</p>
+    <div class="selos"><span>🏷️ Desconto de verdade</span><span>💜 Curadoria própria</span><span>🚚 Compra segura na loja</span></div>
   </div>
 </section>
 
@@ -176,7 +179,7 @@ function render(){
         <a class="botao" href="${p.link}" target="_blank" rel="noopener sponsored">Ver oferta na Shopee</a>
       </div>
     </article>`).join('')
-  : '<p class="vazio">Nenhuma oferta encontrada. Tente outra busca ou categoria. 🧡</p>';
+  : '<p class="vazio">Nenhuma oferta encontrada. Tente outra busca ou categoria. 💜</p>';
 }
 busca.addEventListener('input', render);
 ordem.addEventListener('change', render);
